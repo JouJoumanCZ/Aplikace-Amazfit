@@ -1,0 +1,150 @@
+{
+  "configVersion": "v3",
+  "app": {
+    "appId": 1099049,
+    "appName": "PID Stop Viewer",
+    "appType": "app",
+    "version": {
+      "code": 2,
+      "name": "1.0.0"
+    },
+    "icon": "icon.png",
+    "vender": "JouJouman",
+    "description": "Odjezdy zastávek PID"
+  },
+  "permissions": [
+    "device:os.network",
+    "device:os.bg_service"
+  ],
+  "runtime": {
+    "apiVersion": {
+      "target": "3.0.0",
+      "minVersion": "3.0.0",
+      "compatible": "3.0.0"
+    }
+  },
+  "targets": {
+    "gtr-4": {
+      "module": {
+        "page": { "pages": ["page/index"] },
+        "app-side": { "path": "app-side/index" },
+        "setting": { "path": "settings/index" }
+      },
+      "platforms": [
+        { "name": "gtr-4", "deviceSource": 7930112, "st": "r", "dw": 466 },
+        { "name": "gtr-4-w", "deviceSource": 7930113, "st": "r", "dw": 466 }
+      ],
+      "designWidth": 466
+    },
+    "gts-4": {
+      "module": {
+        "page": { "pages": ["page/index"] },
+        "app-side": { "path": "app-side/index" },
+        "setting": { "path": "settings/index" }
+      },
+      "platforms": [
+        { "name": "gts-4", "deviceSource": 7995648, "st": "s", "dw": 390 },
+        { "name": "gts-4-w", "deviceSource": 7995649, "st": "s", "dw": 390 }
+      ],
+      "designWidth": 390
+    },
+    "gtr-3-pro": {
+      "module": {
+        "page": { "pages": ["page/index"] },
+        "app-side": { "path": "app-side/index" },
+        "setting": { "path": "settings/index" }
+      },
+      "platforms": [
+        { "name": "gtr-3-pro", "deviceSource": 229, "st": "r", "dw": 480 },
+        { "name": "gtr-3-pro-w", "deviceSource": 230, "st": "r", "dw": 480 }
+      ],
+      "designWidth": 480
+    },
+    "gtr-3": {
+      "module": {
+        "page": { "pages": ["page/index"] },
+        "app-side": { "path": "app-side/index" },
+        "setting": { "path": "settings/index" }
+      },
+      "platforms": [
+        { "name": "gtr-3", "deviceSource": 226, "st": "r", "dw": 454 },
+        { "name": "gtr-3-w", "deviceSource": 227, "st": "r", "dw": 454 }
+      ],
+      "designWidth": 454
+    },
+    "gts-3": {
+      "module": {
+        "page": { "pages": ["page/index"] },
+        "app-side": { "path": "app-side/index" },
+        "setting": { "path": "settings/index" }
+      },
+      "platforms": [
+        { "name": "gts-3", "deviceSource": 224, "st": "s", "dw": 390 },
+        { "name": "gts-3-w", "deviceSource": 225, "st": "s", "dw": 390 }
+      ],
+      "designWidth": 390
+    },
+    "t-rex-2": {
+      "module": {
+        "page": { "pages": ["page/index"] },
+        "app-side": { "path": "app-side/index" },
+        "setting": { "path": "settings/index" }
+      },
+      "platforms": [
+        { "name": "t-rex-2", "deviceSource": 8323072, "st": "r", "dw": 454 }
+      ],
+      "designWidth": 454
+    },
+    "falcon": {
+      "module": {
+        "page": { "pages": ["page/index"] },
+        "app-side": { "path": "app-side/index" },
+        "setting": { "path": "settings/index" }
+      },
+      "platforms": [
+        { "name": "falcon", "deviceSource": 8454144, "st": "r", "dw": 416 }
+      ],
+      "designWidth": 416
+    },
+    "cheetah-pro": {
+      "module": {
+        "page": { "pages": ["page/index"] },
+        "app-side": { "path": "app-side/index" },
+        "setting": { "path": "settings/index" }
+      },
+      "platforms": [
+        { "name": "cheetah-pro", "deviceSource": 8650752, "st": "r", "dw": 480 }
+      ],
+      "designWidth": 480
+    },
+    "cheetah": {
+      "module": {
+        "page": { "pages": ["page/index"] },
+        "app-side": { "path": "app-side/index" },
+        "setting": { "path": "settings/index" }
+      },
+      "platforms": [
+        { "name": "cheetah", "deviceSource": 8585216, "st": "r", "dw": 454 }
+      ],
+      "designWidth": 454
+    },
+    "active": {
+      "module": {
+        "page": { "pages": ["page/index"] },
+        "app-side": { "path": "app-side/index" },
+        "setting": { "path": "settings/index" }
+      },
+      "platforms": [
+        { "name": "active", "deviceSource": 8323328, "st": "s", "dw": 390 },
+        { "name": "active-w", "deviceSource": 8323329, "st": "s", "dw": 390 }
+      ],
+      "designWidth": 390
+    }
+  },
+  "i18n": {
+    "en-US": {
+      "appName": "PID Stop Viewer"
+    }
+  },
+  "defaultLanguage": "en-US"
+}
